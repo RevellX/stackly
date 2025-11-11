@@ -1,0 +1,7 @@
+POST http://localhost:5127/example/create
+Content-Type: application/json
+
+{
+    "Name": "Piesek",
+    "Price": 10.0
+}
