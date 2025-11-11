@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("stackly")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+457f6513ffeaaf0afc8d3e692854c446d55735e0")]
 [assembly: System.Reflection.AssemblyProductAttribute("stackly")]
 [assembly: System.Reflection.AssemblyTitleAttribute("stackly")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
